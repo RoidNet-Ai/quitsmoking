@@ -4,7 +4,7 @@ Ten-week stop smoking plan: quit date, craving tools, nicotine replacement guida
 
 - Package: `com.roidnet.quitsmoking`
 - Name: Quit Smoking Plan / خطة الإقلاع عن التدخين
-- Content: 30 guide entries in English and Arabic, 5 sections, 10 programme weeks, 5 log fields.
+- Content: 48 guide entries in English and Arabic, 8 sections, 10 programme weeks, 5 log fields.
 - Languages: English and Arabic, full RTL, Latin digits.
 - Storage: on device only (shared_preferences). No account, no network calls, no analytics, no ads.
 
