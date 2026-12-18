@@ -13,7 +13,7 @@ class SignatureSection extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final lang = state.lang;
-    final entries = state.entries;
+    final entries = state.displayEntries;
     final clean = entries.where((e) => ((e.values['cigarettes'] as num?)?.toInt() ?? 1) == 0).toList();
     final lastSmoked = entries.where((e) => ((e.values['cigarettes'] as num?)?.toInt() ?? 0) > 0);
     final days = clean.length;
