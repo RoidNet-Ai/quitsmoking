@@ -12,6 +12,9 @@ const AppSpec spec = AppSpec(
   seedColor: Color(0xFF1F7A6B),
   introEn: 'A ten-week plan built on what quit services actually do: set a date, prepare the triggers, use the medicine properly, ride the craving for five minutes, and count the money.',
   introAr: 'خطة عشرة أسابيع مبنية على ما تفعله خدمات الإقلاع فعلاً: حدد تاريخاً وجهّز المسببات واستخدم الدواء كما يجب واصمد خمس دقائق أمام الرغبة وأحصِ المال.',
+  hasSignature: true,
+  signatureTitleEn: 'Smoke-free counter',
+  signatureTitleAr: 'عداد الأيام بلا تدخين',
   reportTitleEn: 'Quit record',
   reportTitleAr: 'سجل الإقلاع',
   sections: [
