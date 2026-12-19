@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/l10n/arabic.dart';
 import '../../core/l10n/digits.dart';
 import '../../core/state/app_state.dart';
 
@@ -58,16 +59,52 @@ class SignatureSection extends StatelessWidget {
   String _duration(Duration d, bool arabic) {
     if (d.inDays >= 365 && d.inDays % 365 == 0) {
       final years = d.inDays ~/ 365;
-      return arabic ? '$years سنة' : '$years ${years == 1 ? 'year' : 'years'}';
+      return countWithUnit(
+        years,
+        arabic ? 'ar' : 'en',
+        one: 'سنة واحدة',
+        two: 'سنتان',
+        few: 'سنوات',
+        many: 'سنة',
+        singular: 'year',
+        plural: 'years',
+      );
     }
     if (d.inDays >= 1) {
       final days = d.inDays;
-      return arabic ? '$days يوم' : '$days ${days == 1 ? 'day' : 'days'}';
+      return countWithUnit(
+        days,
+        arabic ? 'ar' : 'en',
+        one: 'يوم واحد',
+        two: 'يومان',
+        few: 'أيام',
+        many: 'يومًا',
+        singular: 'day',
+        plural: 'days',
+      );
     }
     if (d.inHours >= 1) {
-      return arabic ? '${d.inHours} ساعة' : '${d.inHours} h';
+      return countWithUnit(
+        d.inHours,
+        arabic ? 'ar' : 'en',
+        one: 'ساعة واحدة',
+        two: 'ساعتان',
+        few: 'ساعات',
+        many: 'ساعة',
+        singular: 'hour',
+        plural: 'hours',
+      );
     }
-    return arabic ? '${d.inMinutes} دقيقة' : '${d.inMinutes} min';
+    return countWithUnit(
+      d.inMinutes,
+      arabic ? 'ar' : 'en',
+      one: 'دقيقة واحدة',
+      two: 'دقيقتان',
+      few: 'دقائق',
+      many: 'دقيقة',
+      singular: 'minute',
+      plural: 'minutes',
+    );
   }
 
   void _craving(BuildContext context, bool arabic) {
@@ -128,7 +165,7 @@ class SignatureSection extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.only(bottom: 8),
               child: Text(
-                '${arabic ? 'يوم' : 'days'} · ${arabic ? 'وفرت' : 'kept'} ${lat(money.round())}',
+                '${countWithUnit(days, lang, one: 'يوم واحد', two: 'يومان', few: 'أيام', many: 'يومًا', singular: 'day', plural: 'days')} · ${arabic ? 'وفرت' : 'saved'} ${lat(money.round())}',
                 style: Theme.of(context).textTheme.bodyMedium,
               ),
             ),
