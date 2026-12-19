@@ -5,7 +5,8 @@ Copy is final for both stores. Nothing here is uploaded: the repo only holds the
 ## English
 
 - App name (17 chars): Quit Smoking Plan
-- Subtitle / short description (82 chars): Ten weeks: quit date, craving tools, medicine timing, money saved and a daily log.
+- App Store subtitle (28 chars): Quit date, cravings, savings
+- Play short description (76 chars): Ten weeks: quit date, craving tools, medicine timing, money saved and a log.
 - Keywords: quit smoking, stop smoking, quit smoking app, nicotine withdrawal, smoking cessation
 
 Full description:
@@ -22,14 +23,15 @@ The medicine section explains why nicotine replacement, varenicline or bupropion
 
 Log cigarettes, craving strength, mood and money not spent. The record totals the savings.
 
-Works offline. No account and no cloud: your entries stay on the phone. The free version shows one non-personalised banner ad, and Pro removes it. English and Arabic with full right-to-left layout.
+Works offline. No account and no cloud: your entries stay on the phone. The app carries one non-personalised banner ad, and the lifetime purchase removes it. English and Arabic with full right-to-left layout.
 
 This is a structured plan and a record, not a medical device, and medicine choices belong to your prescriber.
 
 ## Arabic
 
 - App name (22 chars): خطة الإقلاع عن التدخين
-- Subtitle / short description (80 chars): عشرة أسابيع: تاريخ الإقلاع وأدوات الرغبة وتوقيت الدواء والمال الموفور وسجل يومي.
+- App Store subtitle (28 chars): تاريخ الإقلاع والرغبة والمال
+- Play short description (80 chars): عشرة أسابيع: تاريخ الإقلاع وأدوات الرغبة وتوقيت الدواء والمال الموفور وسجل يومي.
 - Keywords: الإقلاع عن التدخين, ترك التدخين, التوقف عن التدخين, سحب النيكوتين, برنامج إقلاع
 
 Full description:
@@ -46,7 +48,7 @@ Full description:
 
 سجّل السجائر وشدة الرغبة والمزاج والمال غير المصروف. والسجل يجمع التوفير.
 
-يعمل دون إنترنت. لا حساب ولا سحابة: تسجيلاتك تبقى على الهاتف. النسخة المجانية تعرض إعلاناً واحداً غير مخصص، وبرو تزيله. بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.
+يعمل دون إنترنت. لا حساب ولا سحابة: تسجيلاتك تبقى على الهاتف. يحمل التطبيق إعلاناً واحداً غير مخصص، والشراء لمرة واحدة يزيله. بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.
 
 هذه خطة منظمة وسجل وليست جهازاً طبياً واختيار الدواء لطبيبك.
 
