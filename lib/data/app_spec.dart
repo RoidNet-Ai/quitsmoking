@@ -277,7 +277,7 @@ const AppSpec spec = AppSpec(
     Section(
       id: 'nrt',
       titleEn: 'Nicotine replacement, product by product',
-      titleAr: 'بدائل النيكوتين منتجاً منتجاً',
+      titleAr: 'بدائل النيكوتين، كل منتج على حدة',
       subtitleEn: '',
       subtitleAr: '',
       items: [
@@ -328,7 +328,7 @@ const AppSpec spec = AppSpec(
     Section(
       id: 'withdrawal',
       titleEn: 'Withdrawal, symptom by symptom',
-      titleAr: 'الانسحاب عرضاً عرضاً',
+      titleAr: 'الانسحاب، عرضاً بعد عرض',
       subtitleEn: '',
       subtitleAr: '',
       items: [
@@ -431,7 +431,7 @@ const AppSpec spec = AppSpec(
   weeks: [
     Week(
       titleEn: 'Week 1: prepare the date',
-      titleAr: 'الأسبوع 1: جهّز التاريخ',
+      titleAr: 'الأسبوع الأول: جهّز التاريخ',
       steps: [
         PlanStep('Set the quit date and write it down', 'حدد تاريخ الإقلاع واكتبه'),
         PlanStep('List the three triggers', 'اكتب المسببات الثلاثة'),
@@ -440,7 +440,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 2: prepare the day',
-      titleAr: 'الأسبوع 2: جهّز اليوم',
+      titleAr: 'الأسبوع الثاني: جهّز اليوم',
       steps: [
         PlanStep('Remove cigarettes and lighters the night before', 'أزل السجائر والولاعات في الليلة السابقة'),
         PlanStep('Tell three people', 'أخبر ثلاثة أشخاص'),
@@ -449,7 +449,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 3: the quit date',
-      titleAr: 'الأسبوع 3: تاريخ الإقلاع',
+      titleAr: 'الأسبوع الثالث: تاريخ الإقلاع',
       steps: [
         PlanStep('Stop completely, no cutting down', 'توقف تماماً بلا تقليل تدريجي'),
         PlanStep('Use the medicine on schedule', 'استخدم الدواء وفق الجدول'),
@@ -458,7 +458,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 4: ride the cravings',
-      titleAr: 'الأسبوع 4: اصمد للرغبة',
+      titleAr: 'الأسبوع الرابع: اصمد للرغبة',
       steps: [
         PlanStep('Delay, breathe, drink, do something else', 'أجّل وتنفس واشرب وافعل شيئاً آخر'),
         PlanStep('Change the scene for three minutes', 'غيّر المكان ثلاث دقائق'),
@@ -467,7 +467,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 5: the mouth and the hands',
-      titleAr: 'الأسبوع 5: الفم واليدان',
+      titleAr: 'الأسبوع الخامس: الفم واليدان',
       steps: [
         PlanStep('Water bottle in the car', 'زجاجة ماء في السيارة'),
         PlanStep('Brush after meals', 'نظف أسنانك بعد الطعام'),
@@ -476,7 +476,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 6: the first month done',
-      titleAr: 'الأسبوع 6: انتهى الشهر الأول',
+      titleAr: 'الأسبوع السادس: انتهى الشهر الأول',
       steps: [
         PlanStep('Read the quit record', 'اقرأ سجل الإقلاع'),
         PlanStep('Count the money saved', 'أحصِ المال الموفور'),
@@ -485,7 +485,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 7: alcohol and nights out',
-      titleAr: 'الأسبوع 7: الكحول والسهرات',
+      titleAr: 'الأسبوع السابع: الكحول والسهرات',
       steps: [
         PlanStep('Plan the exit from one high-risk night', 'خطط للخروج من سهرة عالية الخطر'),
         PlanStep('Tell a friend to watch for it', 'اطلب من صديق مراقبة ذلك'),
@@ -494,7 +494,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 8: stress without smoke',
-      titleAr: 'الأسبوع 8: التوتر بلا تدخين',
+      titleAr: 'الأسبوع الثامن: التوتر بلا تدخين',
       steps: [
         PlanStep('One breathing exercise daily', 'تمرين تنفس واحد يومياً'),
         PlanStep('Walk twenty minutes after work', 'امش عشرين دقيقة بعد العمل'),
@@ -503,7 +503,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 9: rebuild the routine',
-      titleAr: 'الأسبوع 9: أعد بناء الروتين',
+      titleAr: 'الأسبوع التاسع: أعد بناء الروتين',
       steps: [
         PlanStep('Replace one smoking ritual with a new one', 'استبدل طقس تدخين واحداً بآخر'),
         PlanStep('Check the weight trend, without dieting', 'راجع اتجاه الوزن دون حمية'),
@@ -512,7 +512,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 10: make it permanent',
-      titleAr: 'الأسبوع 10: اجعله دائماً',
+      titleAr: 'الأسبوع العاشر: اجعله دائماً',
       steps: [
         PlanStep('Read the ten-week summary', 'اقرأ ملخص العشرة أسابيع'),
         PlanStep('Write the one reason you keep', 'اكتب السبب الواحد الذي تحتفظ به'),
