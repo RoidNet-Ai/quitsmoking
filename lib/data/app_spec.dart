@@ -14,6 +14,7 @@ const AppSpec spec = AppSpec(
   introAr: 'خطة عشرة أسابيع مبنية على ما تفعله خدمات الإقلاع فعلاً: حدد تاريخاً وجهّز المسببات واستخدم الدواء كما يجب واصمد خمس دقائق أمام الرغبة وأحصِ المال.',
   hasSignature: true,
   hasSound: false,
+  hasMedicines: false,
   signatureTitleEn: 'Your recovery timeline',
   signatureTitleAr: 'خط زمني لتعافيك',
   reportTitleEn: 'Quit record',
