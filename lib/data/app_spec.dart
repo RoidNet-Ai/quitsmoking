@@ -15,6 +15,7 @@ const AppSpec spec = AppSpec(
   hasSignature: true,
   hasSound: false,
   hasMedicines: false,
+  feminine: false,
   proHeadlineEn: 'No ads, and one page for the quit plan.',
   proHeadlineAr: 'بلا إعلانات، وصفحة واحدة لخطة الإقلاع.',
   sheetIntroEn: 'Your quit date, the cravings you logged, and the days you have kept.',
