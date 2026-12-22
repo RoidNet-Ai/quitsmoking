@@ -37,8 +37,8 @@ const AppSpec spec = AppSpec(
       id: 'prepare',
       titleEn: 'Before the quit date',
       titleAr: 'قبل تاريخ الإقلاع',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Preparation is what separates a quit attempt from a wish. Two weeks of it doubles the chance.',
+      subtitleAr: 'التحضير هو ما يفرق محاولة الإقلاع عن الأمنية. أسبوعان منه يضاعفان الفرصة.',
       items: [
         Item(
           titleEn: 'Set a date within two weeks',
@@ -88,8 +88,8 @@ const AppSpec spec = AppSpec(
       id: 'first72',
       titleEn: 'The first seventy-two hours',
       titleAr: 'الاثنتان والسبعون ساعة الأولى',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Nicotine leaves the body in about three days. The first three days are the hardest and the most predictable.',
+      subtitleAr: 'يخرج النيكوتين من الجسم في نحو ثلاثة أيام. الأيام الثلاثة الأولى هي الأصعب والأكثر توقعاً.',
       items: [
         Item(
           titleEn: 'Know the physical timeline',
@@ -139,8 +139,8 @@ const AppSpec spec = AppSpec(
       id: 'cravings',
       titleEn: 'Cravings, and what to do in five minutes',
       titleAr: 'الرغبة وما تفعله في خمس دقائق',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'A craving peaks and passes in three to five minutes whether or not you smoke. The skill is outlasting it, not resisting forever.',
+      subtitleAr: 'الرغبة تبلغ ذروتها وتمر في ثلاث إلى خمس دقائق سواء دخنت أم لا. المهارة أن تصمد لها لا أن تقاوم للأبد.',
       items: [
         Item(
           titleEn: 'Delay, breathe, drink',
@@ -190,8 +190,8 @@ const AppSpec spec = AppSpec(
       id: 'weight',
       titleEn: 'Weight, food and the mouth',
       titleAr: 'الوزن والطعام والفم',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Average weight gain after quitting is four to five kilograms, and it is smaller than most people fear.',
+      subtitleAr: 'زيادة الوزن المعتادة بعد الإقلاع أربعة إلى خمسة كيلوغرامات وهي أقل مما يخافه معظم الناس.',
       items: [
         Item(
           titleEn: 'Do not diet in the first month',
@@ -241,8 +241,8 @@ const AppSpec spec = AppSpec(
       id: 'staying',
       titleEn: 'Staying quit',
       titleAr: 'البقاء ممتنعاً',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Most relapses happen in the first three months, usually in a situation that was not planned for.',
+      subtitleAr: 'معظم الانتكاسات في الأشهر الثلاثة الأولى وعادة في موقف لم يُخطط له.',
       items: [
         Item(
           titleEn: 'Know the three high-risk situations',
@@ -292,8 +292,8 @@ const AppSpec spec = AppSpec(
       id: 'nrt',
       titleEn: 'Nicotine replacement, product by product',
       titleAr: 'بدائل النيكوتين، كل منتج على حدة',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'The medicine is the difference between a hard week and a failed attempt. Using it properly matters more than which one you pick.',
+      subtitleAr: 'الدواء هو الفرق بين أسبوع صعب ومحاولة فاشلة. استخدامه كما يجب أهم من اختيار نوعه.',
       items: [
         Item(
           titleEn: 'Patches give the baseline',
@@ -343,8 +343,8 @@ const AppSpec spec = AppSpec(
       id: 'withdrawal',
       titleEn: 'Withdrawal, symptom by symptom',
       titleAr: 'الانسحاب، عرضاً بعد عرض',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Most symptoms peak in the first week and settle within four. Knowing the timeline stops a normal week feeling like failure.',
+      subtitleAr: 'معظم الأعراض تبلغ ذروتها في الأسبوع الأول وتستقر خلال أربعة. معرفة الجدول تمنع أسبوعاً عادياً من أن يبدو فشلاً.',
       items: [
         Item(
           titleEn: 'Irritability and low mood: days one to seven',
@@ -394,8 +394,8 @@ const AppSpec spec = AppSpec(
       id: 'after',
       titleEn: 'After a slip, and the health timeline',
       titleAr: 'بعد الزلة والجدول الصحي',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'A slip is a data point. The people who stay quit are the ones who analyse it instead of abandoning the attempt.',
+      subtitleAr: 'الزلة نقطة بيانات. من يبقون ممتنعين هم من يحللونها بدل هجر المحاولة.',
       items: [
         Item(
           titleEn: 'Write the four Ws of a slip',
